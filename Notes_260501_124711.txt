@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charly</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family:Arial;
+      background:linear-gradient(120deg,#0f172a,#1e293b);
+      color:white;
+      text-align:center;
+    }
+
+    header{
+      padding:60px 20px;
+      background:#111827;
+    }
+
+    h1{
+      font-size:50px;
+      margin:0;
+    }
+
+    p{
+      color:#cbd5e1;
+      font-size:18px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 25px;
+      background:#22c55e;
+      color:white;
+      text-decoration:none;
+      border-radius:8px;
+    }
+
+    section{
+      padding:40px;
+    }
+
+    footer{
+      background:#111827;
+      padding:15px;
+      margin-top:30px;
+      color:#94a3b8;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>CHARLY</h1>
+  <p>Bienvenue sur mon site officiel 🌐</p>
+  <a class="btn" href="#">Me contacter</a>
+</header>
+
+<section>
+  <h2>À propos</h2>
+  <p>Je suis Charly. Bienvenue sur mon site personnel.</p>
+</section>
+
+<section>
+  <h2>Objectif</h2>
+  <p>Partager mes projets, mes idées et mes activités.</p>
+</section>
+
+<footer>
+  © 2026 Charly - Tous droits réservés
+</footer>
+
+</body>
+</html>
